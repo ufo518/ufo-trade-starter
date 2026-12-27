@@ -12,9 +12,10 @@
 
 ---
 
-## 🚀 Early Access & Waitlist / 预约 Pro 本地一键包与定制咨询
+## 🚀 Online Sandbox & Waitlist / 在线试玩与预约 Pro 本地一键包
 
-👉 **[30 秒加入 Waitlist（获取 Pro 本地部署包首发早鸟通知 / 定制咨询）](https://ufo-trade.cloud.run/?utm_source=github&utm_campaign=ufo_starter)**
+- 🧪 **[免安装浏览器在线试玩 Starter 沙盒（涨跌停精算 / 未来函数毒化测试 / 防幻觉 Prompt）](https://ufo-trade.cloud.run/starter)**
+- 👉 **[30 秒加入 Waitlist（获取 Pro 本地部署包首发早鸟通知 / 定制咨询）](https://ufo-trade.cloud.run/?utm_source=github&utm_campaign=ufo_starter)**
 
 ---
 
