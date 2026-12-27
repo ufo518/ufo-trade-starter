@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+*.key
+*.db
+config/watchlist.yaml
+.DS_Store
