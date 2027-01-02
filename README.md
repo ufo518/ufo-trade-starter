@@ -12,9 +12,9 @@
 
 ---
 
-## 🚀 Online Sandbox & Waitlist / 在线试玩与预约 Pro 本地一键包
+## 🚀 Online Sandbox 2.0 & Waitlist / 在线交互试玩与预约
 
-- 🧪 **[免安装浏览器在线试玩 Starter 沙盒（涨跌停精算 / 未来函数毒化测试 / 防幻觉 Prompt）](https://ufo-trade.cloud.run/starter)**
+- 🧪 **[免安装浏览器在线试玩 Starter 2.0（六方资金博弈罗盘 / RRG 行业轮动回放 / 涨跌停精算 / 未来函数毒化测试）](https://ufo-trade.cloud.run/starter?utm_source=github)**
 - 👉 **[30 秒加入 Waitlist（获取 Pro 本地部署包首发早鸟通知 / 定制咨询）](https://ufo-trade.cloud.run/?utm_source=github&utm_campaign=ufo_starter)**
 
 ---
